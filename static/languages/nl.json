@@ -1,12 +1,15 @@
 {
-  "title": "Hoe groot is het risico op sociale uitsluiting voor mensen met een beperking in de EU?",
-  "subtitle": "In 2024 liep 28,7% van de mensen met een beperking in de EU risico op armoede of sociale uitsluiting, vergeleken met 17,9% van de mensen zonder beperking. In 2016 was dit 30,4%.",
+  "title": "Wat is de kans op sociale uitsluiting voor EU-burgers met een handicap?",
+  "subtitle": "In 2025 liep 28,8% van de mensen met een beperking in de EU risico op armoede of sociale uitsluiting, vergeleken met 17,7% van de mensen zonder beperking. In 2016 lag dit percentage op 30,4%.",
   "textNoteDescription": "Opmerking",
-  "textNote": "Deze dataset omvat alleen mensen van 16 jaar en ouder met enige of ernstige bewegingsbeperking. De gegevens voor Luxemburg zijn afkomstig uit 2022.",
+  "textNote": "Deze dataset bevat alleen gegevens van personen van 16 jaar en ouder met lichte of ernstige beperkingen in hun dagelijkse activiteiten. De gegevens voor Luxemburg zijn afkomstig uit 2022.",
   "textSourceDescription": "Bron",
   "textSource": "Eurostat (2024)",
   "linkDataAccessDescription": "Toegang tot de gegevens",
   "legend1": "Geen gegevens beschikbaar",
   "tooltipExtraInfoLabel": "Klik hier",
+  "extraInfo_LT": "Voorlopige waarde volgens Eurostat.",
+  "extraInfo_LU": "Laatst beschikbare gegevens: 2022. Eurostat signaleert een onderbreking in de tijdreeks.",
+  "extraInfo_SK": "Eurostat signaleert een breuk in de tijdreeks.",
   "customUnitLabel": "van mensen met een beperking"
 }

@@ -1,12 +1,15 @@
 {
-  "title": "¿Cuál es el riesgo de exclusión social de las personas con discapacidad en la UE?",
-  "subtitle": "En 2024, el 28,7 % de las personas con discapacidad en la UE corrían riesgo de pobreza o exclusión social, en comparación con el 17,9 % de las personas sin discapacidad. En 2016, la cifra era del 30,4 %.",
+  "title": "¿Cuál es la probabilidad de exclusión social para los ciudadanos de la UE con discapacidad?",
+  "subtitle": "En 2025, el 28,8 % de las personas con discapacidad en la UE corrían el riesgo de pobreza o exclusión social, en comparación con el 17,7 % de las personas sin discapacidad. Esta cifra se situaba en el 30,4 % en 2016.",
   "textNoteDescription": "Nota",
-  "textNote": "Este conjunto de datos solo incluye personas mayores de 16 años con alguna o grave limitación de la actividad. Los datos de Luxemburgo corresponden a 2022.",
+  "textNote": "Este conjunto de datos solo incluye a personas de 16 años o más con limitaciones de actividad leves o graves. Los datos de Luxemburgo corresponden al año 2022.",
   "textSourceDescription": "Fuente",
   "textSource": "Eurostat (2024)",
   "linkDataAccessDescription": "Acceder a los datos",
   "legend1": "No hay datos disponibles",
   "tooltipExtraInfoLabel": "haga clic aquí",
+  "extraInfo_LT": "Valor provisional de Eurostat.",
+  "extraInfo_LU": "Últimos datos disponibles: 2022. Eurostat señala una ruptura en la serie temporal.",
+  "extraInfo_SK": "Eurostat señala una ruptura en la serie temporal.",
   "customUnitLabel": "de personas con discapacidad"
 }

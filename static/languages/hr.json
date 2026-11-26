@@ -1,12 +1,15 @@
 {
-  "title": "Koliki je rizik socijalne isključenosti za osobe s invaliditetom u EU?",
-  "subtitle": "U 2024. godini 28,7% osoba s invaliditetom u EU bilo je u riziku od siromaštva ili socijalne isključenosti, u usporedbi sa 17,9% osoba bez invaliditeta. Ta je brojka u 2016. godini iznosila 30,4.",
+  "title": "Kolika je vjerojatnost socijalne isključenosti za građane EU s invaliditetom?",
+  "subtitle": "U 2025. godini 28,8% osoba s invaliditetom u EU bilo je u riziku od siromaštva ili socijalne isključenosti, u usporedbi sa 17,7% osoba bez invaliditeta. Ta je brojka u 2016. godini iznosila 30,4%.",
   "textNoteDescription": "Bilješka",
-  "textNote": "Ovaj skup podataka uključuje samo osobe u dobi od 16 godina ili starije s određenim ili teškim ograničenjem aktivnosti. Podaci za Luksemburg su iz 2022. godine.",
+  "textNote": "Ovaj skup podataka uključuje samo osobe u dobi od 16 i više godina s blagim ili teškim ograničenjima aktivnosti. Podaci za Luksemburg su iz 2022. godine.",
   "textSourceDescription": "Izvor",
   "textSource": "Eurostat (2024.)",
   "linkDataAccessDescription": "Pristup podacima",
   "legend1": "Nema dostupnih podataka",
   "tooltipExtraInfoLabel": "Kliknite ovdje",
+  "extraInfo_LT": "Privremena vrijednost Eurostata.",
+  "extraInfo_LU": "Najnoviji dostupni podaci: 2022. Eurostat označava prekid u vremenskoj seriji.",
+  "extraInfo_SK": "Eurostat označava prekid u vremenskoj seriji.",
   "customUnitLabel": "osoba s invaliditetom"
 }

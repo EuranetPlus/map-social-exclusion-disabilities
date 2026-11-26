@@ -1,12 +1,15 @@
 {
-  "title": "Care este riscul de excluziune socială pentru persoanele cu dizabilități din UE?",
-  "subtitle": "În 2024, 28,7% dintre persoanele cu dizabilități din UE erau expuse riscului de sărăcie sau excluziune socială, comparativ cu 17,9% dintre persoanele fără dizabilități. Cifra era de 30,4 în 2016.",
+  "title": "Care este probabilitatea de excluziune socială pentru cetățenii UE cu dizabilități?",
+  "subtitle": "În 2025, 28,8% dintre persoanele cu dizabilități din UE erau expuse riscului de sărăcie sau excluziune socială, comparativ cu 17,7% dintre persoanele fără dizabilități. Cifra era de 30,4% în 2016.",
   "textNoteDescription": "Nota",
-  "textNote": "Acest set de date include doar persoane cu vârsta de 16 ani sau peste, cu o anumită sau severă limitare a activității. Datele pentru Luxemburg sunt din 2022.",
+  "textNote": "Acest set de date include doar persoane cu vârsta de 16 ani și peste, cu limitări de activitate ușoare sau severe. Datele pentru Luxemburg sunt din 2022.",
   "textSourceDescription": "Sursă",
   "textSource": "Eurostat (2024)",
   "linkDataAccessDescription": "Accesați datele",
   "legend1": "Nu sunt disponibile date",
   "tooltipExtraInfoLabel": "Click aici",
+  "extraInfo_LT": "Valoare provizorie Eurostat.",
+  "extraInfo_LU": "Cele mai recente date disponibile: 2022. Eurostat semnalează o întrerupere a seriei cronologice.",
+  "extraInfo_SK": "Eurostat semnalează o întrerupere a seriei cronologice.",
   "customUnitLabel": "persoanelor cu dizabilități"
 }

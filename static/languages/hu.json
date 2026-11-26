@@ -1,12 +1,15 @@
 {
-  "title": "Mekkora a társadalmi kirekesztés kockázata a fogyatékkal élők számára az EU-ban?",
-  "subtitle": "2024-ben az EU-ban a fogyatékkal élők 28,7%-a volt kitéve a szegénység vagy a társadalmi kirekesztés kockázatának, szemben a nem fogyatékkal élők 17,9%-ával. Ez a szám 2016-ban 30,4% volt.",
+  "title": "Mekkora a társadalmi kirekesztés valószínűsége a fogyatékkal élő uniós polgárok esetében?",
+  "subtitle": "2025-ben az EU-ban a fogyatékkal élők 28,8%-a volt kitéve a szegénység vagy a társadalmi kirekesztés kockázatának, szemben a fogyatékkal nem élők 17,7%-ával. Ez az arány 2016-ban még 30,4% volt.",
   "textNoteDescription": "Jegyzet",
-  "textNote": "Ez az adathalmaz csak a 16 éves vagy annál idősebb, valamilyen vagy súlyos aktivitási korlátozottsággal rendelkező személyeket tartalmazza. A luxemburgi adatok 2022-ből származnak.",
+  "textNote": "Ez az adathalmaz csak a 16 éves és idősebb, enyhe vagy súlyos aktivitási korlátozottsággal élő személyeket tartalmazza. A luxemburgi adatok 2022-ből származnak.",
   "textSourceDescription": "Forrás",
   "textSource": "Eurostat (2024)",
   "linkDataAccessDescription": "Hozzáférés az adatokhoz",
   "legend1": "Nincsenek elérhető adatok",
   "tooltipExtraInfoLabel": "Kattintson ide",
+  "extraInfo_LT": "Előzetes Eurostat-érték.",
+  "extraInfo_LU": "Legfrissebb elérhető adatok: 2022. Az Eurostat törést jelez az idősorban.",
+  "extraInfo_SK": "Az Eurostat törést jelez az idősorban.",
   "customUnitLabel": "fogyatékkal élők"
 }

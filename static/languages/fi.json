@@ -1,12 +1,15 @@
 {
-  "title": "Mikä on vammaisten sosiaalisen syrjäytymisen riski EU:ssa?",
-  "subtitle": "Vuonna 2024 28,7 % vammaisista EU:ssa oli köyhyys- tai sosiaalisen syrjäytymisen riskissä, kun vammattomien osuus oli 17,9 %. Vuonna 2016 luku oli 30,4 %.",
+  "title": "Mikä on sosiaalisen syrjäytymisen todennäköisyys vammaisilla EU-kansalaisilla?",
+  "subtitle": "Vuonna 2025 EU:ssa 28,8 prosenttia vammaisista oli köyhyys- tai sosiaalisen syrjäytymisen riskissä, kun vammattomien vastaava luku oli 17,7 prosenttia. Vuonna 2016 luku oli 30,4 prosenttia.",
   "textNoteDescription": "Huomautus",
-  "textNote": "Tämä aineisto sisältää vain 16-vuotiaat ja sitä vanhemmat henkilöt, joilla on jonkin verran tai vakavaa toimintakyvyn rajoitusta. Luxemburgin tiedot ovat vuodelta 2022.",
+  "textNote": "Tämä aineisto sisältää vain 16-vuotiaita ja sitä vanhempia henkilöitä, joilla on lieviä tai vakavia toimintarajoitteita. Luxemburgin tiedot ovat vuodelta 2022.",
   "textSourceDescription": "Lähde",
   "textSource": "Eurostat (2024)",
   "linkDataAccessDescription": "Käytä tietoja",
   "legend1": "Ei tietoja saatavilla",
   "tooltipExtraInfoLabel": "Klikkaa tästä",
+  "extraInfo_LT": "Alustava Eurostatin arvo.",
+  "extraInfo_LU": "Viimeisimmät saatavilla olevat tiedot: 2022. Eurostat merkitsee katkoksen aikasarjassa.",
+  "extraInfo_SK": "Eurostat merkitsee katkoksen aikasarjassa.",
   "customUnitLabel": "vammaisten ihmisten"
 }

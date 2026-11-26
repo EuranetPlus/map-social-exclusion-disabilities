@@ -1,12 +1,15 @@
 {
-  "title": "Kakšno je tveganje socialne izključenosti za invalide v EU?",
-  "subtitle": "Leta 2024 je bilo 28,7 % invalidov v EU na robu tveganja revščine ali socialne izključenosti v primerjavi s 17,9 % neinvalidov. Leta 2016 je ta številka znašala 30,4 %.",
+  "title": "Kakšna je verjetnost socialne izključenosti za invalidne državljane EU?",
+  "subtitle": "Leta 2025 je bilo 28,8 % invalidov v EU na robu tveganja revščine ali socialne izključenosti v primerjavi s 17,7 % ljudi brez invalidnosti. Leta 2016 je ta številka znašala 30,4 %.",
   "textNoteDescription": "Opomba",
-  "textNote": "Ta nabor podatkov vključuje samo osebe, stare 16 let ali več, z nekaj ali hudimi omejitvami aktivnosti. Podatki za Luksemburg so iz leta 2022.",
+  "textNote": "Ta nabor podatkov vključuje samo posameznike, stare 16 let in več, z blagimi ali hudimi omejitvami aktivnosti. Podatki za Luksemburg so iz leta 2022.",
   "textSourceDescription": "Vir",
   "textSource": "Eurostat (2024)",
   "linkDataAccessDescription": "Dostop do podatkov",
   "legend1": "Ni na voljo podatkov",
   "tooltipExtraInfoLabel": "Kliknite tukaj",
+  "extraInfo_LT": "Začasna vrednost Eurostata.",
+  "extraInfo_LU": "Najnovejši razpoložljivi podatki: 2022. Eurostat opozarja na prekinitev časovne vrste.",
+  "extraInfo_SK": "Eurostat opozarja na prekinitev časovne vrste.",
   "customUnitLabel": "invalidov"
 }

@@ -1,12 +1,15 @@
 {
-  "title": "X'inhu r-riskju ta' esklużjoni soċjali għal persuni b'diżabilità fl-UE?",
-  "subtitle": "Fl-2024, 28.7% tal-persuni b'diżabilità fl-UE kienu f'riskju ta' faqar jew esklużjoni soċjali, meta mqabbla ma' 17.9% tal-persuni mingħajr diżabilità. Iċ-ċifra kienet ta' 30.4 fl-2016.",
+  "title": "X'inhi l-probabbiltà ta' esklużjoni soċjali għaċ-ċittadini tal-UE b'diżabilità?",
+  "subtitle": "Fl-2025, 28.8% tal-persuni b'diżabilità fl-UE kienu f'riskju ta' faqar jew esklużjoni soċjali, meta mqabbla ma' 17.7% tal-persuni mingħajr diżabilità. Iċ-ċifra kienet ta' 30.4% fl-2016.",
   "textNoteDescription": "Nota",
-  "textNote": "Dan is-sett ta' dejta jinkludi biss persuni li għandhom 16-il sena jew aktar b'xi limitazzjoni jew limitazzjoni severa fl-attività. Id-dejta għal-Lussemburgu hija mill-2022.",
+  "textNote": "Dan is-sett ta' dejta jinkludi biss individwi ta' 16-il sena jew aktar b'limitazzjonijiet ħfief jew severi fl-attività. Id-dejta għal-Lussemburgu hija mill-2022.",
   "textSourceDescription": "Sors",
   "textSource": "L-Eurostat (2024)",
   "linkDataAccessDescription": "Aċċessa d-dejta",
   "legend1": "L-ebda dejta disponibbli",
   "tooltipExtraInfoLabel": "Ikklikkja hawn",
+  "extraInfo_LT": "Valur proviżorju tal-Eurostat.",
+  "extraInfo_LU": "L-aħħar dejta disponibbli: 2022. L-Eurostat jindika waqfa fis-serje ta' żmien.",
+  "extraInfo_SK": "L-Eurostat jindika waqfa fis-serje taż-żmien.",
   "customUnitLabel": "ta’ persuni b’diżabilità"
 }

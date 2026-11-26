@@ -1,12 +1,15 @@
 {
-  "title": "Kāds ir sociālās atstumtības risks cilvēkiem ar invaliditāti ES?",
-  "subtitle": "2024. gadā 28,7 % cilvēku ar invaliditāti ES bija pakļauti nabadzības vai sociālās atstumtības riskam, salīdzinot ar 17,9 % cilvēku bez invaliditātes. 2016. gadā šis rādītājs bija 30,4 %.",
+  "title": "Kāda ir sociālās atstumtības iespējamība ES pilsoņiem ar invaliditāti?",
+  "subtitle": "2025. gadā 28,8 % cilvēku ar invaliditāti ES bija pakļauti nabadzības vai sociālās atstumtības riskam, salīdzinot ar 17,7 % cilvēku bez invaliditātes. 2016. gadā šis rādītājs bija 30,4 %.",
   "textNoteDescription": "Piezīme",
-  "textNote": "Šajā datu kopā ir iekļauti tikai cilvēki vecumā no 16 gadiem ar dažiem vai smagiem aktivitāšu ierobežojumiem. Dati par Luksemburgu ir no 2022. gada.",
+  "textNote": "Šajā datu kopā ir iekļautas tikai personas no 16 gadu vecuma ar viegliem vai smagiem aktivitātes ierobežojumiem. Dati par Luksemburgu ir no 2022. gada.",
   "textSourceDescription": "Avots",
   "textSource": "Eurostat (2024)",
   "linkDataAccessDescription": "Piekļūstiet datiem",
   "legend1": "Dati nav pieejami",
   "tooltipExtraInfoLabel": "Noklikšķiniet šeit",
+  "extraInfo_LT": "Provizoriskā Eurostat vērtība.",
+  "extraInfo_LU": "Jaunākie pieejamie dati: 2022. gads. Eurostat norāda uz pārtraukumu laikrindā.",
+  "extraInfo_SK": "Eurostat norāda uz pārtraukumu laikrindā.",
   "customUnitLabel": "cilvēku ar invaliditāti"
 }

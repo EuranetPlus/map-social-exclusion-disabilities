@@ -1,12 +1,15 @@
 {
-  "title": "Quels sont les risques d'exclusion sociale pour les personnes handicapées dans l'UE ?",
-  "subtitle": "En 2024, 28,7 % des personnes handicapées dans l'UE étaient menacées de pauvreté ou d'exclusion sociale, contre 17,9 % des personnes non handicapées. Ce chiffre s'élevait à 30,4 % en 2016.",
+  "title": "Quel est le risque d'exclusion sociale pour les citoyens de l'UE en situation de handicap ?",
+  "subtitle": "En 2025, 28,8 % des personnes handicapées dans l'UE étaient menacées de pauvreté ou d'exclusion sociale, contre 17,7 % des personnes non handicapées. Ce chiffre s'élevait à 30,4 % en 2016.",
   "textNoteDescription": "Note",
-  "textNote": "Cet ensemble de données ne concerne que les personnes âgées de 16 ans et plus présentant une limitation d'activité, légère ou sévère. Les données relatives au Luxembourg datent de 2022.",
+  "textNote": "Cet ensemble de données ne comprend que les personnes âgées de 16 ans et plus présentant des limitations d'activité légères ou sévères. Les données relatives au Luxembourg datent de 2022.",
   "textSourceDescription": "Source",
   "textSource": "Eurostat (2024)",
   "linkDataAccessDescription": "Accéder aux données",
   "legend1": "Aucune donnée disponible",
   "tooltipExtraInfoLabel": "Cliquez ici",
+  "extraInfo_LT": "Valeur provisoire d'Eurostat.",
+  "extraInfo_LU": "Dernières données disponibles : 2022. Eurostat signale une rupture dans la série chronologique.",
+  "extraInfo_SK": "Eurostat signale une rupture dans la série chronologique.",
   "customUnitLabel": "des personnes handicapées"
 }

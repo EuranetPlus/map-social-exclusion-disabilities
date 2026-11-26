@@ -1,6 +1,6 @@
 {
-  "title": "Welches Risiko der sozialen Ausgrenzung besteht für Menschen mit Behinderungen in der EU?",
-  "subtitle": "Im Jahr 2024 waren 28,7 % der Menschen mit Behinderung in der EU von Armut oder sozialer Ausgrenzung bedroht, verglichen mit 17,9 % der Menschen ohne Behinderung. Im Jahr 2016 lag dieser Wert bei 30,4 %.",
+  "title": "Wie hoch ist die Wahrscheinlichkeit sozialer Ausgrenzung für EU-Bürger mit Behinderungen?",
+  "subtitle": "Im Jahr 2025 waren 28,8 % der Menschen mit Behinderungen in der EU von Armut oder sozialer Ausgrenzung bedroht, verglichen mit 17,7 % der Menschen ohne Behinderungen. Im Jahr 2016 lag dieser Wert bei 30,4 %.",
   "textNoteDescription": "Notiz",
   "textNote": "Dieser Datensatz umfasst ausschließlich Personen ab 16 Jahren mit leichten oder schweren Aktivitätseinschränkungen. Die Daten für Luxemburg stammen aus dem Jahr 2022.",
   "textSourceDescription": "Quelle",
@@ -8,5 +8,8 @@
   "linkDataAccessDescription": "Greifen Sie auf die Daten zu.",
   "legend1": "Keine Daten verfügbar",
   "tooltipExtraInfoLabel": "klicken Sie hier",
+  "extraInfo_LT": "Vorläufiger Eurostat-Wert.",
+  "extraInfo_LU": "Aktuellste verfügbare Daten: 2022. Eurostat weist auf einen Bruch in der Zeitreihe hin.",
+  "extraInfo_SK": "Eurostat meldet einen Bruch in der Zeitreihe.",
   "customUnitLabel": "Menschen mit Behinderungen"
 }

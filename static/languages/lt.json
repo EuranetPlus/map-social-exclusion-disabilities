@@ -1,12 +1,15 @@
 {
-  "title": "Kokia socialinės atskirties rizika gresia neįgaliesiems ES?",
-  "subtitle": "2024 m. 28,7 % neįgaliųjų ES grėsė skurdas arba socialinė atskirtis, palyginti su 17,9 % neįgaliųjų. 2016 m. šis skaičius siekė 30,4 %.",
+  "title": "Kokia socialinės atskirties tikimybė ES piliečiams su negalia?",
+  "subtitle": "2025 m. 28,8 % neįgaliųjų ES grėsė skurdas arba socialinė atskirtis, palyginti su 17,7 % negalios neturinčių asmenų. 2016 m. šis skaičius siekė 30,4 %.",
   "textNoteDescription": "Pastaba",
-  "textNote": "Šiame duomenų rinkinyje pateikiami tik 16 metų ir vyresni asmenys, turintys tam tikrų arba sunkių veiklos apribojimų. Liuksemburgo duomenys yra 2022 m.",
+  "textNote": "Šiame duomenų rinkinyje pateikiami tik 16 metų ir vyresni asmenys, turintys lengvų arba sunkių veiklos apribojimų. Liuksemburgo duomenys yra 2022 m.",
   "textSourceDescription": "Šaltinis",
   "textSource": "Eurostatas (2024 m.)",
   "linkDataAccessDescription": "Prieiga prie duomenų",
   "legend1": "Nėra duomenų",
   "tooltipExtraInfoLabel": "Spustelėkite čia",
-  "customUnitLabel": "neįgaliųjų"
+  "extraInfo_LT": "Preliminari Eurostato vertė.",
+  "extraInfo_LU": "Naujausi turimi duomenys: 2022 m. „Eurostat“ žymi laiko eilutės trūkį.",
+  "extraInfo_SK": "„Eurostat“ žymi laiko eilutės trūkį.",
+  "customUnitLabel": "žmonių su negalia"
 }
